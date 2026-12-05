@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use Shesha or build on its design, please cite the paper below."
+title: Shesha
+type: software
+authors:
+  - family-names: Baganal Krishna
+    given-names: Nehal
+  - family-names: Tahir
+    given-names: Anam
+  - family-names: Khamis
+    given-names: Firas
+  - family-names: Arashloo
+    given-names: Mina Tahmasbi
+  - family-names: Zink
+    given-names: Michael
+  - family-names: Rizk
+    given-names: Amr
+repository-code: "https://github.com/nehalbaganal/Shesha"
+preferred-citation:
+  type: article
+  title: "Shesha: Opportunistic In-network Acceleration of Asynchronous Distributed Reinforcement Learning"
+  authors:
+    - family-names: Baganal Krishna
+      given-names: Nehal
+    - family-names: Tahir
+      given-names: Anam
+    - family-names: Khamis
+      given-names: Firas
+    - family-names: Arashloo
+      given-names: Mina Tahmasbi
+    - family-names: Zink
+      given-names: Michael
+    - family-names: Rizk
+      given-names: Amr
+  journal: Proceedings of the ACM on Networking
+  volume: 4
+  issue: CoNEXT3
+  notes: Article 39
+  year: 2026
+  month: 9
+  doi: "10.1145/3830394"
+  url: "https://doi.org/10.1145/3830394"
